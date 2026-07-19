@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact &amp; Order — Sweet P's Bakery, Freetown</title>
+<meta name="description" content="Contact Sweet P's Bakery in Freetown to order a custom cake. WhatsApp, phone, email and location details.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧁</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="topbar">
+  <p>📍 23 Syke Street, Freetown &nbsp;•&nbsp; Custom orders taken daily &nbsp;•&nbsp; <a href="tel:+23275132238">+232 75 132238</a></p>
+</div>
+
+<header class="site-header">
+  <nav class="nav container">
+    <a href="index.html" class="logo">Sweet P<span class="logo-dot">'s</span><span class="logo-sub">Bakery</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">Our Story</a></li>
+      <li><a href="menu.html">Creations</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="reviews.html">Reviews</a></li>
+      <li><a href="contact.html" class="btn-nav active" aria-current="page">Order a Cake</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow">Let's bake something</p>
+      <h1>Ready to order your cake?</h1>
+      <p class="section-lead">Reach out with your date, theme and flavour — we'll confirm design and price, and get it on our baking calendar.</p>
+    </div>
+    <div class="scallop scallop-cream"></div>
+  </section>
+
+  <section class="contact">
+    <div class="container contact-grid">
+      <div class="contact-copy">
+        <h2>Get in touch</h2>
+        <div class="contact-details">
+          <a href="https://wa.me/23275132238" class="contact-line" target="_blank" rel="noopener">
+            <span class="contact-icon">🟢</span> WhatsApp: +232 75 132238
+          </a>
+          <a href="tel:+23275132238" class="contact-line">
+            <span class="contact-icon">📞</span> Call: +232 75 132238
+          </a>
+          <a href="mailto:sweetpsbakerysl@gmail.com" class="contact-line">
+            <span class="contact-icon">✉️</span> sweetpsbakerysl@gmail.com
+          </a>
+          <span class="contact-line">
+            <span class="contact-icon">📍</span> 23 Syke Street, Freetown, Sierra Leone
+          </span>
+          <a href="https://www.facebook.com/sweetpsbakerysl/" class="contact-line" target="_blank" rel="noopener">
+            <span class="contact-icon">📘</span> facebook.com/sweetpsbakerysl
+          </a>
+          <a href="https://www.instagram.com/sweetpsbakery_sl/" class="contact-line" target="_blank" rel="noopener">
+            <span class="contact-icon">📸</span> @sweetpsbakery_sl
+          </a>
+        </div>
+      </div>
+
+      <form class="order-form" id="orderForm">
+        <h3>Send an order enquiry</h3>
+        <label>Your name
+          <input type="text" name="name" required placeholder="e.g. Aminata Kamara">
+        </label>
+        <label>Phone or WhatsApp number
+          <input type="tel" name="phone" required placeholder="e.g. 076 123456">
+        </label>
+        <label>Occasion &amp; date needed
+          <input type="text" name="occasion" required placeholder="e.g. Birthday, 14 August">
+        </label>
+        <label>Tell us about the cake
+          <textarea name="details" rows="4" placeholder="Size, flavour, theme, colours, number of guests..."></textarea>
+        </label>
+        <button type="submit" class="btn btn-primary btn-block">Send enquiry via WhatsApp</button>
+        <p class="form-note">This opens WhatsApp with your details pre-filled — nothing is submitted until you send it there.</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <p class="logo footer-logo">Sweet P<span class="logo-dot">'s</span><span class="logo-sub">Bakery</span></p>
+      <p>Custom cakes &amp; baked goods, made fresh in Freetown, Sierra Leone.</p>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <p><a href="about.html">Our Story</a><br><a href="menu.html">Creations</a><br><a href="gallery.html">Gallery</a><br><a href="reviews.html">Reviews</a></p>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p><a href="tel:+23275132238">+232 75 132238</a><br><a href="mailto:sweetpsbakerysl@gmail.com">sweetpsbakerysl@gmail.com</a><br>23 Syke Street, Freetown</p>
+    </div>
+    <div>
+      <h4>Follow</h4>
+      <p><a href="https://www.facebook.com/sweetpsbakerysl/" target="_blank" rel="noopener">Facebook</a><br><a href="https://www.instagram.com/sweetpsbakery_sl/" target="_blank" rel="noopener">Instagram</a></p>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© <span id="year"></span> Sweet P's Bakery. All rights reserved.</p>
+  </div>
+</footer>
+
+<a href="https://wa.me/23275132238" class="wa-float" target="_blank" rel="noopener" aria-label="Order on WhatsApp">💬</a>
+
+<script src="script.js"></script>
+</body>
+</html>
