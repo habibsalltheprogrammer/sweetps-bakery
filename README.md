@@ -18,7 +18,7 @@ No frameworks, no build process — pure HTML/CSS/JS, so it's instantly deployab
 
 ## Real business details already wired in
 - Address: 23 Syke Street, Freetown
-- Phone / WhatsApp: +232 75 132238
+- Phone / WhatsApp: +23276549769
 - Email: sweetpsbakerysl@gmail.com
 - Instagram: @sweetpsbakery_sl
 - Facebook: facebook.com/sweetpsbakerysl
